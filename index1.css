@@ -1,0 +1,186 @@
+.container {
+    display: grid;
+    grid-template-rows: 100px 580px 100px;
+
+    .header {
+        background-color: cornflowerblue;
+        gap: 30px;
+
+        nav {
+            border: solid;
+            background-color: rgb(74, 113, 204);
+            border-radius: 50px;
+            border: rgb(97, 136, 213), solid;
+            height: 70px;
+            margin-top: 10px;
+            margin-bottom: 30px;
+
+
+            .logo {
+                align-items: right;
+                padding: 10px;
+                display: flex;
+                margin-bottom: 50px;
+                gap: 10px;
+                color: #ffffff;
+                font-weight: bold;
+
+                img {
+                    height: 40px;
+                    width: 40px;
+                    border-radius: 50px;
+                    margin-bottom: 50px;
+
+
+                    .naukri {
+                        font-weight: 500;
+                        font-size: larger;
+                        margin-bottom: 0px;
+                        gap: 50px;
+
+                    }
+                }
+            }
+
+            .navbar {
+                display: flex;
+                gap: 90px;
+                margin-left: 100px;
+                padding: 0px;
+                font-weight: 600;
+                color: rgb(255, 255, 255);
+
+
+                .offerings {
+
+                    margin-left: 10px;
+                    gap: 30px;
+                    margin-bottom: 70px;
+
+                }
+
+                .Naukri {
+                    margin-bottom: 70px;
+
+
+                }
+
+                .num {
+                    margin-bottom: 70px;
+                }
+
+                .Buy {
+                    margin-bottom: 70px;
+                    border: skyblue;
+                    border-radius: 10px;
+
+                    button {
+                        margin-bottom: 70px;
+                        border: rgb(118, 202, 235);
+                        border-radius: 10px;
+                        padding: 10px;
+                        background-color: rgb(255, 255, 255);
+                        font-weight: bold;
+                        color: #510bd2;
+
+                    }
+
+                }
+            }
+        }
+    }
+
+    .main-content {
+        background-color: antiquewhite;
+        display: flex;
+        gap: 120px;
+
+        form {
+            background-color: cornflowerblue;
+            border: rgb(255, 255, 255), solid;
+            height: 250px;
+            width: 350px;
+            border-radius: 40px;
+            padding: 30px;
+            margin: 40px;
+            color: #ffffff;
+            box-shadow: 10px;
+
+            input {
+                margin: 10px;
+                padding: 10px;
+                border: #ffffff, solid;
+                background-color: rgb(185, 200, 232);
+                border-radius: 15px;
+                width: 300px;
+
+            }
+
+            button {
+                margin-left: 150px;
+                margin-top: 10px;
+                padding: 10px;
+                background-color: rgb(185, 200, 232);
+                border: #ffffff, solid;
+                border-radius: 15px;
+                font-weight: bold;
+                color: #ffffff;
+                display: flex;
+            }
+
+            .pics {
+                display: flex;
+                gap: 50px;
+                align-items: center;
+                margin-top: 100px;
+
+                img {
+                    height: 150px;
+                    width: 150px;
+                    border-radius: 20px;
+                }
+            }
+
+        }
+
+        .photo {
+            display: flex;
+
+            img {
+                border-radius: 25px;
+
+                margin: 40px;
+                border: rgb(68, 131, 179), solid;
+                align-items: left;
+                justify-self: flex-end;
+                height: 320px;
+                width: 460px;
+            }
+
+        }
+    }
+
+    .pics {
+        display: flex;
+        flex: content;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-top: 100px;
+
+        img {
+            height: 150px;
+            width: 150px;
+            border-radius: 20px;
+        }
+    }
+
+
+
+    .footer {
+        background-color: cornflowerblue;
+
+
+
+    }
+
+}

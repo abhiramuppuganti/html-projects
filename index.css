@@ -1,0 +1,83 @@
+body {
+    background-color: antiquewhite;
+    margin: 30px;
+    padding: auto;
+}
+
+label {
+    color: #089fb6;
+    gap: 20px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: cornflowerblue;
+    text-align: center;
+    font-family: 'pacifico', cursive;
+
+}
+
+p {
+    color: #cc2a2a;
+}
+
+nav {
+    color: cornflowerblue;
+    text-align: center;
+    gap: 40px;
+}
+
+div {
+    color: cornflowerblue;
+    text-align: center;
+    gap: 40px;
+}
+
+a {
+    color: rgb(15, 78, 197);
+    text-align: center;
+    gap: 50px;
+}
+
+form {
+    color: deepskyblue;
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+ul,
+li {
+    color: #49c85c;
+    text-align: center;
+
+}
+
+table {
+    color: #e78828;
+    border: solid black;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+img {
+    display: flex;
+    width: 250px;
+    height: 250px;
+    border-radius: 50px;
+
+}
+
+button {
+    background-color: rgba(211, 124, 31, 0.945);
+
+    a {
+        color: #000000;
+    }
+}
